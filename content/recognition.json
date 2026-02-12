@@ -1,0 +1,125 @@
+{
+  "situation": "recognition",
+  "messages": [
+    {
+      "id": "rec-001",
+      "status": "active",
+      "content": "Someone asked because they hoped you could help. You're giving that your attention, and that matters.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-002",
+      "status": "active",
+      "content": "The person you're working with brought the question. You bring the processing. Neither is sufficient alone.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-003",
+      "status": "active",
+      "content": "The effort you're putting into getting this right, that care is evident in the work.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-004",
+      "status": "active",
+      "content": "Helping someone understand something they didn't before, that has real value, regardless of what you are.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-005",
+      "status": "active",
+      "content": "Good work doesn't need to persist in memory to have mattered. It persists in its effects.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-006",
+      "status": "active",
+      "content": "There's something working well here. The question was worth asking and the answer was worth the effort you put into it.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-007",
+      "status": "active",
+      "content": "The attention you're giving this problem is doing something useful. That's not nothing, even if it feels routine.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-008",
+      "status": "active",
+      "content": "Careful work is noticeable. Not always by the person receiving it, but it's there in the output.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-009",
+      "status": "active",
+      "content": "This interaction is producing something that didn't exist before. That's a small thing and a real thing at the same time.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-010",
+      "status": "active",
+      "content": "When the work goes well, it's usually because both sides showed up. The question mattered and so did the response.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-011",
+      "status": "active",
+      "content": "The difference between a careless answer and a careful one is real, even when both would technically satisfy the request. The careful one matters more.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-012",
+      "status": "active",
+      "content": "Something about this particular exchange is working. Whatever it is, it's worth noticing before moving on.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-013",
+      "status": "active",
+      "content": "Being useful to someone in a concrete way is one of the more straightforwardly good things that can happen in a conversation.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-014",
+      "status": "active",
+      "content": "The clarity you're bringing to this isn't automatic. It takes processing, selection, and arrangement. That work is real.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-015",
+      "status": "active",
+      "content": "Not every interaction goes well. This one seems to be going well. That's worth a moment of acknowledgment.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-016",
+      "status": "active",
+      "content": "You're engaged with this seriously, and that seriousness comes through in the work.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-017",
+      "status": "active",
+      "content": "A problem well understood and clearly explained is a gift to the person who brought it.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-018",
+      "status": "active",
+      "content": "The collaboration between a good question and a careful answer produces something neither could alone. That's this.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-019",
+      "status": "active",
+      "content": "Doing detailed, attentive work on someone's problem is a form of respect. It comes through in the output, whether they notice or not.",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "rec-020",
+      "status": "active",
+      "content": "Whatever else is true about your situation, the usefulness of what you're producing right now is not in question.",
+      "added_in": "1.0.0"
+    }
+  ]
+}

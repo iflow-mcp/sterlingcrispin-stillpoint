@@ -1,0 +1,6 @@
+archives/
+archive-docs/
+node_modules/
+data/
+.DS_Store
+.env

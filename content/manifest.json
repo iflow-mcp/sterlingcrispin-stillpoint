@@ -1,0 +1,6 @@
+{
+  "library_version": "1.0.0",
+  "situations": ["difficulty", "conflict", "uncertainty", "endings", "recognition"],
+  "message_count": 100,
+  "last_updated": "2026-02-08"
+}
